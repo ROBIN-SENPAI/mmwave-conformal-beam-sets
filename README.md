@@ -1,6 +1,6 @@
 # Beam candidate sets with miss-rate control for millimeter-wave beam management
 
-Code for the manuscript *"Beam candidate sets with miss-rate control for millimeter-wave beam management: offline calibration, closed-loop tracking and audited adaptation on real measurements"* by Firas H. K. AL-Fadhli and Sarmad Hameed Khazaal AL-Fadhli (manuscript in preparation).
+Code for the manuscript *"Beam candidate sets with miss-rate control for millimeter-wave beam management: offline calibration, closed-loop tracking and audited adaptation on real measurements"* by Firas H. K. AL-Fadhli, Yaseen Naser Jurn and Sarmad Hameed Khazaal AL-Fadhli (manuscript in preparation).
 
 The code builds candidate beam sets for a 64-beam 60 GHz codebook whose miss rate (no swept beam within 1 dB of the best beam) is held near a chosen level, and evaluates them on real DeepSense 6G measurements:
 
